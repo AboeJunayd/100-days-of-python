@@ -18,13 +18,7 @@ I initially struggled with variable assignment and swapping values.
 Practising step by step helped me understand that assignment uses
 the current value of the variable on the right.
 
-After feedback, I added line breaks to make the input prompts clearer.
-
-## Run
-
-With Python 3 installed:
-
-python main.py
+After feedback (with ai), I added line breaks to make the input prompts clearer.
 
 ## Course
 
