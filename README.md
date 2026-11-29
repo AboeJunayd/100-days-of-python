@@ -1,2 +1,38 @@
-# 100-days-of-python
-My Python learning journey through Angela Yu's 100 Days of Code course, with daily projects and notes.
+# 100 Days of Python
+
+My learning journey through Angela Yu's **100 Days of Code:
+The Complete Python Pro Bootcamp**.
+
+I'm starting with limited programming experience and documenting
+my progress through projects, practice and reflection.
+
+## Why I'm learning Python
+
+With a background in cybersecurity and SOC operations, I want to
+develop programming skills that I can eventually apply to automation,
+log analysis and security investigations.
+
+For now, my focus is on understanding the fundamentals and being
+able to explain the code I write.
+
+## What this repository contains
+
+Each completed course day has its own folder containing:
+
+- The Python project.
+- A short README explaining its purpose.
+- Notes on what I learned and found challenging.
+
+I follow the course at my own pace. Day numbers refer to course
+sections, rather than consecutive calendar days.
+
+## Progress
+
+| Day | Project | Concepts |
+| --- | --- | --- |
+| [001](day-001-band-name-generator/) | Band Name Generator | Input, output, variables and string concatenation |
+
+## Course credit
+
+Projects are based on Angela Yu's 100 Days of Code course on Udemy.
+This repository documents my own implementations and learning notes.
