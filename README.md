@@ -31,6 +31,7 @@ sections, rather than consecutive calendar days.
 | Day | Project | Concepts |
 | --- | --- | --- |
 | [001](day-001-band-name-generator/) | Band Name Generator | Input, output, variables and string concatenation |
+| [002](day-002-tip-calculator/) | Tip Calculator | Numeric types, type conversion, arithmetic, rounding and f-strings |
 
 ## Course credit
 
