@@ -32,6 +32,8 @@ sections, rather than consecutive calendar days.
 | --- | --- | --- |
 | [001](day-001-band-name-generator/) | Band Name Generator | Input, output, variables and string concatenation |
 | [002](day-002-tip-calculator/) | Tip Calculator | Numeric types, type conversion, arithmetic, rounding and f-strings |
+| [003](day-003-treasure-island/) | Treasure Island | Conditionals, nested conditions, string comparisons and indentation |
+| [004](day-004-rock-paper-scissors/) | Rock Paper Scissors | Random numbers, lists, indexing, logical operators and game logic |
 
 ## Course credit
 
