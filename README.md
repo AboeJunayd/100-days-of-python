@@ -34,8 +34,9 @@ sections, rather than consecutive calendar days.
 | [002](day-002-tip-calculator/) | Tip Calculator | Numeric types, type conversion, arithmetic, rounding and f-strings |
 | [003](day-003-treasure-island/) | Treasure Island | Conditionals, nested conditions, string comparisons and indentation |
 | [004](day-004-rock-paper-scissors/) | Rock Paper Scissors | Random numbers, lists, indexing, logical operators and game logic |
+| [005](day-005-password-generator/) | Password Generator & FizzBuzz | For loops, range, modulo, append, shuffle and string building |
 
 ## Course credit
 
 Projects are based on Angela Yu's 100 Days of Code course on Udemy.
-This repository documents my own implementations and learning notes.
+This repository documents my implementations, guided exercises and learning notes.
